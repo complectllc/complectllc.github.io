@@ -3,44 +3,298 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="stylesheet" type="text/css" href="index.css">
 		<title>ООО ЧОО «КОМПЛЕКТ»</title>
+		<style>
+			@media screen {
+				html {
+					color-scheme: light dark;
+				}
+				body {
+					font-family: ui-sans-serif, sans-serif;
+					margin: 0;
+				}
+				nav {
+					position: sticky;
+					background: Canvas;
+					top: 0;
+				}
+				header > section > div, main > section > div {
+					min-block-size: 100vb;
+				}
+			}
+			@media all {
+				body {
+					overflow-wrap: anywhere;
+				}
+				section > div {
+					margin-inline: auto;
+					max-inline-size: 80ch;
+					padding: 8px;
+				}
+				header > section > div, main > section > div {
+					display: flex;
+					flex-flow: column nowrap;
+					align-items: flex-start;
+					justify-content: center;
+				}
+				nav > section > div > details > summary {
+					display: inline-block;
+				}
+				nav > section > div > details > :not(summary) {
+					display: inline-block;
+					flex-flow: row wrap;
+					align-items: center;
+					justify-content: space-between;
+					gap: 8px;
+				}
+				footer > section > div {
+					display: flex;
+					flex-flow: row wrap;
+					align-items: center;
+					justify-content: space-between;
+				}
+				a {
+					color: inherit;
+				}
+				img {
+					inline-size: 100%;
+					block-size: auto;
+				}
+				table {
+					inline-size: 100%;
+					border-collapse: collapse;
+				}
+				td, th {
+					padding-inline: 8px;
+				}
+				td, th[scope='row'] {
+					border: solid thin;
+					text-align: start;
+				}
+				.symbol {
+					font-family: 'Material Symbols Outlined', ui-sans-serif, sans-serif;
+					font-weight: normal;
+					font-style: normal;
+					font-size: 48px;
+					line-height: 1;
+					vertical-align: middle;
+					letter-spacing: normal;
+					text-transform: none;
+					display: inline-block;
+					white-space: nowrap;
+					word-wrap: normal;
+					direction: ltr;
+					-webkit-font-feature-settings: 'liga';
+					-webkit-font-smoothing: antialiased;
+				}
+			}
+			@media screen and (min-inline-size: 80ch) {
+				nav > section > div > details::details-content {
+					content-visibility: visible;
+				}
+				.small-screen {
+					display: none;
+				}
+			}
+			@font-face {
+				font-family: 'Material Symbols Outlined';
+				font-style: normal;
+				font-weight: 400;
+				font-display: swap;
+				src: url('media/symbols.woff2') format('woff2');
+			}
+		</style>
 	</head>
 	<body>
 		<nav>
 			<section>
 				<div>
-					<p><a href="#welcome">Компания</a></p>
-					<p><a href="#about">О нас</a></p>
-					<p><a href="#contact">Контакты</a></p>
+					<details>
+						<summary>
+							<p><span class="symbol small-screen">menu</span> <a target="_self" href="#welcome">Лого</a></p>
+						</summary>
+						<p><a target="_self" href="#services">Деятельность</a></p>
+						<p><a target="_self" href="#property">Объекты</a></p>
+						<p><a target="_self" href="#methods">Методика</a></p>
+						<p><a target="_self" href="#details">Реквизиты</a></p>
+						<p><a target="_self" href="#contacts">Контакты</a></p>
+					</details>
 				</div>
 			</section>
 		</nav>
 		<header>
-			<section>
-				<div id="welcome">
+			<section id="welcome">
+				<div>
 					<p>Добро пожаловать на сайт</p>
 					<h1>ООО ЧОО «КОМПЛЕКТ»</h1>
+					<p>Исполняем обязанности — защищаем права</p>
 				</div>
 			</section>
 		</header>
 		<main>
-			<section>
-				<div id="about">
-					<h2>О нас</h2>
+			<section id="services">
+				<div>
+					<h2>Деятельность</h2>
+					<p><span class="symbol">person_shield</span>Обеспечение безопасности персонала и посетителей</p>
+					<p><span class="symbol">diamond</span>Предотвращение хищений и порчи имущества</p>
+					<p><span class="symbol">detection_and_zone</span> Реализация контрольно-пропускного режима</p>
+					<p><span class="symbol">balance</span> Поддержание правопорядка</p>
+					<p><span class="symbol">crisis_alert</span> Реагирование на угрозы</p>
 				</div>
 			</section>
 			<section>
-				<div id="contact">
+				<div id="property">
+					<h2>Объекты</h2>
+					<h3>Торогово-развлекательные центры</h3>
+					<h3>Объекты фонда реноваций</h3>
+					<h3>Объекты строительства</h3>
+					<h3>Коттеджные поселки</h3>
+					<picture>
+						<img type="image/webp" width="1920" height="1080" src="media/gusarovo.webp">
+					</picture>
+					<h3>Объекты культуры</h3>
+					<picture>
+						<img type="image/jpeg" width="1600" height="800" src="media/nesterenko.jpg">
+					</picture>
+					<h3>Базы отдыха</h3>
+				</div>
+			</section>
+			<section>
+				<div id="methods">
+					<h2>Методика</h2>
+					<p><span class="symbol">person_shield</span> Активное присутствие подготовленных сотрудников охраны</p>
+					<p><span class="symbol">detection_and_zone</span> Строгий контроль доступа на территорию объекта</p>
+					<p><span class="symbol">speed_camera</span> Наблюдение и видеонаблюдение за обстановкой</p>
+					<p><span class="symbol">crisis_alert</span> Локализация угроз и незамедлительное реагирование</p>
+					<p><span class="symbol">dangerous</span> Пресечение попыток противоправных деяний</p>
+					<p><span class="symbol">e911_emergency</span> Фиксация фактов нарушений и передача информации</p>
+					<p><span class="symbol">front_hand</span> Блокировка путей отступления нарушителей</p>
+					<p><span class="symbol">local_police</span> Содействие сотрудникам правоохранительных органов</p>
+				</div>
+			</section>
+			<section>
+				<div id="details">
+					<h2>Реквизиты</h2>
+
+					<table>
+						<tbody>
+							<tr>
+								<th scope="colgroup" colspan="2"><h3>Информационная карта</h3></th>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Полное наименование организации</h4></th>
+								<td><p>Общество ограниченной ответственности Частная охранная организация «КОМПЛЕКТ»</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Краткое наименование организации</h4></th>
+								<td><p>ООО ЧОО «КОМПЛЕКТ»</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Номер государственной регистрации ОГРН</h4></th>
+								<td><p>5167746443728</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Дата государственной регистрации</h4></th>
+								<td><p>13.12.2016</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Юридический адрес</h4></th>
+								<td><p>119270, г. Москва, вн.тер.г. муниципальный округ Хамовники, пр-кт Комсомольский, д. 41, помещ. 5П</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ИНН</h4></th>
+								<td><p>7726393058</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>КПП</h4></th>
+								<td><p>770401001</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКАТО</h4></th>
+								<td><p>45286590000</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКВЭД</h4></th>
+								<td><p>80.10, 80.20, 80.30</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКПО</h4></th>
+								<td><p>05966523</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКФС</h4></th>
+								<td><p>16</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКОПФ</h4></th>
+								<td><p>12300</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКТМО</h4></th>
+								<td><p>45383000000</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ОКОГУ</h4></th>
+								<td><p>4210014</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>ПФР, ФСС</h4></th>
+								<td><p>1056627282</p></td>
+							</tr>
+						</tbody>
+						<tbody>
+							<tr>
+								<th scope="colgroup" colspan="2"><h3>Банковские реквизиты</h3></th>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Номер расчетного счета (р\с)</h4></th>
+								<td><p>40702810802680012349</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Наименование банка</h4></th>
+								<td><p>АО «АЛЬФА-БАНК»</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Корреспондентский счет</h4></th>
+								<td><p>30101810200000000593</p></td>
+							</tr>
+							<tr>
+								<th scope="row"><h4>БИК</h4></th>
+								<td><p>044525593</p></td>
+							</tr>
+						</tbody>
+						<tbody>
+							<tr>
+								<th scope="colgroup" colspan="2"><h3>Данные о руководстве</h3></th>
+							</tr>
+							<tr>
+								<th scope="row"><h4>Генеральный директор</h4></th>
+								<td><p>Голубев Артур Мерлуевич</p></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section>
+				<div id="contacts">
 					<h2>Контакты</h2>
+
+					<h3>Телефон</h3>
+					<p><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
+					<h3>Ватсапп</h3>
+					<p><span class="symbol">perm_phone_msg</span> <a dir="ltr" target="_blank" href="https://web.whatsapp.com/send?phone=79653446298">+7 (965) 344-62-98</a></p>
+					<h3>Телеграм</h3>
+					<p><span class="symbol">send</span> <a dir="ltr" target="_blank" href="https://t.me/+79653446298">+7 (965) 344-62-98</a></p>
+					<h3>Электронная почта</h3>
+					<p><span class="symbol">mail</span> <a dir="ltr" target="_blank" href="mailto:komplekt25@bk.ru">komplekt25@bk.ru</a></p>
 				</div>
 			</section>
 		</main>
 		<footer>
 			<section>
 				<div>
-					<p><a href="#agreement">Условия использования сайта</a></p>
-					<p><a href="#privacy">Политика конфиденциальности сайта</a></p>
+					<p>© 2026 ООО ЧОО «КОМПЛЕКТ»</p>
+					<p><a target="_self" href="#privacy">Политика конфиденциальности</a></p>
 				</div>
 			</section>
 		</footer>

@@ -24,3 +24,6 @@
 
 Можно на бесплатном хостинге с бесплатным именем, но в перспективе надо, чтобы не блокировали
 В перспективе может потребоваться раскрутка сайта
+
+Ссылка на шрифт с иконками:
+https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=balance,crisis_alert,dangerous,detection_and_zone,diamond,e911_emergency,front_hand,local_police,mail,menu,perm_phone_msg,person_shield,phone_in_talk,send,speed_camera
