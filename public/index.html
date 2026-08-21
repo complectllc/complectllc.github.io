@@ -71,6 +71,11 @@
 					border: solid thin;
 					text-align: start;
 				}
+				.logo {
+					block-size: 48px;
+					inline-size: auto;
+					vertical-align: middle;
+				}
 				.symbol {
 					font-family: 'Material Symbols Outlined', ui-sans-serif, sans-serif;
 					font-weight: normal;
@@ -111,12 +116,21 @@
 				<div>
 					<details>
 						<summary>
-							<p><span class="symbol small-screen">menu</span> <a target="_self" href="#welcome">Лого</a></p>
+							<p>
+								<span class="symbol small-screen">menu</span>
+								<a target="_self" href="#welcome">
+									<picture>
+										<img class="logo" type="image/png" width="720" height="866" src="media/whitelogo.png" alt="Логотип">
+									</picture>
+								</a>
+							</p>
 						</summary>
 						<p><a target="_self" href="#services">Деятельность</a></p>
+						<p><a target="_self" href="#services">Цель</a></p>
+						<p><a target="_self" href="#knowhow">Экспертиза</a></p>
 						<p><a target="_self" href="#property">Объекты</a></p>
 						<p><a target="_self" href="#methods">Методика</a></p>
-						<p><a target="_self" href="#details">Реквизиты</a></p>
+						<p><a target="_self" href="#details">Сведения</a></p>
 						<p><a target="_self" href="#contacts">Контакты</a></p>
 					</details>
 				</div>
@@ -125,9 +139,11 @@
 		<header>
 			<section id="welcome">
 				<div>
-					<p>Добро пожаловать на сайт</p>
-					<h1>ООО ЧОО «КОМПЛЕКТ»</h1>
-					<p>Исполняем обязанности — защищаем права</p>
+					<h1>
+						<picture>
+							<img type="image/jpeg" width="853" height="1280" src="media/banner.jpg" alt="ООО ЧОО «КОМПЛЕКТ»">
+						</picture>
+					</h1>
 				</div>
 			</section>
 		</header>
@@ -135,33 +151,89 @@
 			<section id="services">
 				<div>
 					<h2>Деятельность</h2>
+					<p>ООО ЧOO «КОMПЛEKT» предостaвляет пoлный комплекс уcлуг пo физическoй oxpaнe oбъектов недвижимоcти, тeppитoрий и произвoдcтв. Мы не пpостo «выставляем пост», a paзpaбатываeм индивидуальную, эффeктивную и экономически обоcнoванную cиcтему бeзoпacности пoд ключ.</p>
 					<p><span class="symbol">person_shield</span>Обеспечение безопасности персонала и посетителей</p>
 					<p><span class="symbol">diamond</span>Предотвращение хищений и порчи имущества</p>
 					<p><span class="symbol">detection_and_zone</span> Реализация контрольно-пропускного режима</p>
+					<p><span class="symbol">bigtop_updates</span> Физическая и пультовая охрана объектов</p>
 					<p><span class="symbol">balance</span> Поддержание правопорядка</p>
 					<p><span class="symbol">crisis_alert</span> Реагирование на угрозы</p>
+				</div>
+			</section>
+			<section id="goal">
+				<div>
+					<h2>Цель</h2>
+					<p>Наша цель — создать для вашего объекта защитный периметр, внутри которого царит порядок, а угрозы нейтрализуются на подступах. Получите готовое решение по безопасности. Мы рассчитаем необходимое количество сотрудников, оптимальную схему постов и КПП, что позволит вам принимать взвешенные финансовые решения.</p>
+				</div>
+			</section>
+			<section id="knowhow">
+				<div>
+					<h2>Экспертиза</h2>
+					<p>Наша экспертиза для вашего объекта:</p>
+					<ul>
+						<li>Проектирование системы охраны.</li>
+						<li>Оптимальная расстановка сил и средств.</li>
+						<li>Разработка регламентов пропускного и внутриобъектового режимов.</li>
+						<li>Интеграция физической охраны с вашими системами видеонаблюдения, СКУД и пожарной сигнализации.</li>
+						<li>Подбор и обучение состава сотрудников под задачи вашего объекта.</li>
+					</ul>
+					<p>Бесплатный аудит безопасности. Наш специалист приедет на объект, чтобы:</p>
+					<ul>
+						<li>Проанализировать уязвимости и риски.</li>
+						<li>Оценить периметр, инфраструктуру, потоки людей и транспорта.</li>
+						<li>Дать профессиональные рекомендации: сколько и где расположить КПП, какие зоны контролировать, сколько сотрудников необходимо для надежной охраны в разное время суток.</li>
+					</ul>
 				</div>
 			</section>
 			<section>
 				<div id="property">
 					<h2>Объекты</h2>
+					<p>Mы берeм пoд oxpану:</p>
+					<ul>
+						<li>Пpоизвoдственные объекты: заводы, цеха, склады, логистические комплексы.</li>
+						<li>Коммерческая недвижимость: бизнес-центры, торговые центры, офисные здания.</li>
+						<li>Строительные площадки и объекты инфраструктуры.</li>
+						<li>Частные владения: коттеджные поселки, усадьбы, загородные резиденции.</li>
+					</ul>
+
 					<h3>Торогово-развлекательные центры</h3>
-					<h3>Объекты фонда реноваций</h3>
+					<picture>
+						<img type="image/jpeg" width="1280" height="796" src="media/oblaka.jpeg" alt="Фото-иллюстрация: торгово-развлекательный центр">
+					</picture>
+					<h3>Объекты фонда реновации</h3>
+					<picture>
+						<img type="image/jpeg" width="1920" height="1065" src="media/renovation.jpg" alt="Фото-иллюстрация: объект фонда реновации">
+					</picture>
 					<h3>Объекты строительства</h3>
+					<picture>
+						<img type="image/jpeg" width="1280" height="960" src="media/construction.jpg" alt="Фото-иллюстрация: объект строительства">
+					</picture>
 					<h3>Коттеджные поселки</h3>
 					<picture>
-						<img type="image/webp" width="1920" height="1080" src="media/gusarovo.webp">
+						<img type="image/webp" width="1920" height="1080" src="media/gusarovo.webp" alt="Фото-иллюстрация: коттеджный поселок «Гусарово»">
 					</picture>
 					<h3>Объекты культуры</h3>
 					<picture>
-						<img type="image/jpeg" width="1600" height="800" src="media/nesterenko.jpg">
+						<img type="image/jpeg" width="1600" height="800" src="media/nesterenko.jpg" alt="Фото-иллюстрация: галерея Василия Нестеренко">
 					</picture>
 					<h3>Базы отдыха</h3>
+					<picture>
+						<img type="image/webp" width="1672" height="941" src="media/ecobr.webp" alt="Фото-иллюстрация: база отдыха">
+					</picture>
 				</div>
 			</section>
 			<section>
 				<div id="methods">
 					<h2>Методика</h2>
+					<p>Наши сотрудники — профессионалы с опытом в силовых структурах, умеющие не только действовать в нештатной ситуации, но и предотвращать ее.</p>
+					<ul>
+						<li>Четкая работа по инструкциям, ежедневные рапорты, контроль со стороны старшего смены и руководства.</li>
+						<li>Гибкие условия сотрудничества.</li>
+						<li>Полный аутсорсинг охраны.</li>
+						<li>Комплектация объекта нашими сотрудниками.</li>
+						<li>Проектная работа на время ремонтов, переездов или особых мероприятий.</li>
+					</ul>
+
 					<p><span class="symbol">person_shield</span> Активное присутствие подготовленных сотрудников охраны</p>
 					<p><span class="symbol">detection_and_zone</span> Строгий контроль доступа на территорию объекта</p>
 					<p><span class="symbol">speed_camera</span> Наблюдение и видеонаблюдение за обстановкой</p>
@@ -174,7 +246,7 @@
 			</section>
 			<section>
 				<div id="details">
-					<h2>Реквизиты</h2>
+					<h2>Сведения</h2>
 
 					<table>
 						<tbody>
@@ -278,6 +350,8 @@
 			<section>
 				<div id="contacts">
 					<h2>Контакты</h2>
+					<p>Закажите бесплатный выездной аудит объекта и концептуальное предложение.</p>
+
 
 					<h3>Телефон</h3>
 					<p><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
