@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" dir="ltr">
+<html id="top" lang="ru" dir="ltr">
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -39,6 +39,11 @@
 				}
 				nav > section > div > details > summary {
 					display: inline-block;
+					list-style: none;
+					cursor: pointer;
+				}
+				nav > section > div > details > summary::-webkit-details-marker {
+					display: none;
 				}
 				nav > section > div > details > :not(summary) {
 					display: inline-block;
@@ -106,7 +111,7 @@
 				font-style: normal;
 				font-weight: 400;
 				font-display: swap;
-				src: url('media/symbols.woff2') format('woff2');
+				src: url('media/symbols.woff') format('woff');
 			}
 		</style>
 	</head>
@@ -118,7 +123,7 @@
 						<summary>
 							<p>
 								<span class="symbol small-screen">menu</span>
-								<a target="_self" href="#welcome">
+								<a target="_self" href="#top">
 									<picture>
 										<img class="logo" type="image/png" width="720" height="866" src="media/whitelogo.png" alt="Логотип">
 									</picture>
@@ -126,22 +131,21 @@
 							</p>
 						</summary>
 						<p><a target="_self" href="#services">Деятельность</a></p>
-						<p><a target="_self" href="#services">Цель</a></p>
-						<p><a target="_self" href="#knowhow">Экспертиза</a></p>
+						<p><a target="_self" href="#expertise">Экспертиза</a></p>
 						<p><a target="_self" href="#property">Объекты</a></p>
 						<p><a target="_self" href="#methods">Методика</a></p>
-						<p><a target="_self" href="#details">Сведения</a></p>
 						<p><a target="_self" href="#contacts">Контакты</a></p>
+						<p><a target="_self" href="#details">Сведения</a></p>
 					</details>
 				</div>
 			</section>
 		</nav>
 		<header>
-			<section id="welcome">
+			<section>
 				<div>
 					<h1>
 						<picture>
-							<img type="image/jpeg" width="853" height="1280" src="media/banner.jpg" alt="ООО ЧОО «КОМПЛЕКТ»">
+							<img type="image/jpeg" width="853" height="1280" src="media/banner.jpg" alt="ООО ЧОО «КОМПЛЕКТ». Ваша безопасность — наша работа!">
 						</picture>
 					</h1>
 				</div>
@@ -151,25 +155,19 @@
 			<section id="services">
 				<div>
 					<h2>Деятельность</h2>
-					<p>ООО ЧOO «КОMПЛEKT» предостaвляет пoлный комплекс уcлуг пo физическoй oxpaнe oбъектов недвижимоcти, тeppитoрий и произвoдcтв. Мы не пpостo «выставляем пост», a paзpaбатываeм индивидуальную, эффeктивную и экономически обоcнoванную cиcтему бeзoпacности пoд ключ.</p>
-					<p><span class="symbol">person_shield</span>Обеспечение безопасности персонала и посетителей</p>
-					<p><span class="symbol">diamond</span>Предотвращение хищений и порчи имущества</p>
+					<p><span class="symbol">castle</span> ООО ЧOO «КОMПЛEKT» предостaвляет пoлный комплекс уcлуг пo физическoй oxpaнe oбъектов недвижимоcти, тeppитoрий и произвoдcтв. Мы не пpостo «выставляем пост», a paзpaбатываeм индивидуальную, эффeктивную и экономически обоcнoванную cиcтему бeзoпacности пoд ключ.</p>
+					<p><span class="symbol">person_shield</span> Обеспечение безопасности персонала и посетителей</p>
+					<p><span class="symbol">diamond</span> Предотвращение хищений и порчи имущества</p>
 					<p><span class="symbol">detection_and_zone</span> Реализация контрольно-пропускного режима</p>
 					<p><span class="symbol">bigtop_updates</span> Физическая и пультовая охрана объектов</p>
 					<p><span class="symbol">balance</span> Поддержание правопорядка</p>
 					<p><span class="symbol">crisis_alert</span> Реагирование на угрозы</p>
 				</div>
 			</section>
-			<section id="goal">
-				<div>
-					<h2>Цель</h2>
-					<p>Наша цель — создать для вашего объекта защитный периметр, внутри которого царит порядок, а угрозы нейтрализуются на подступах. Получите готовое решение по безопасности. Мы рассчитаем необходимое количество сотрудников, оптимальную схему постов и КПП, что позволит вам принимать взвешенные финансовые решения.</p>
-				</div>
-			</section>
-			<section id="knowhow">
+			<section id="expertise">
 				<div>
 					<h2>Экспертиза</h2>
-					<p>Наша экспертиза для вашего объекта:</p>
+					<p><span class="symbol">lightbulb</span> Наша экспертиза для вашего объекта:</p>
 					<ul>
 						<li>Проектирование системы охраны.</li>
 						<li>Оптимальная расстановка сил и средств.</li>
@@ -177,57 +175,49 @@
 						<li>Интеграция физической охраны с вашими системами видеонаблюдения, СКУД и пожарной сигнализации.</li>
 						<li>Подбор и обучение состава сотрудников под задачи вашего объекта.</li>
 					</ul>
-					<p>Бесплатный аудит безопасности. Наш специалист приедет на объект, чтобы:</p>
+					<p><span class="symbol">troubleshoot</span> Бесплатный аудит безопасности. Наш специалист приедет на объект, чтобы:</p>
 					<ul>
 						<li>Проанализировать уязвимости и риски.</li>
 						<li>Оценить периметр, инфраструктуру, потоки людей и транспорта.</li>
 						<li>Дать профессиональные рекомендации: сколько и где расположить КПП, какие зоны контролировать, сколько сотрудников необходимо для надежной охраны в разное время суток.</li>
 					</ul>
+					<p><span class="symbol">target</span> Наша цель — создать для вашего объекта защитный периметр, внутри которого царит порядок, а угрозы нейтрализуются на подступах. Получите готовое решение по безопасности. Мы рассчитаем необходимое количество сотрудников, оптимальную схему постов и КПП, что позволит вам принимать взвешенные финансовые решения.</p
 				</div>
 			</section>
 			<section>
 				<div id="property">
 					<h2>Объекты</h2>
-					<p>Mы берeм пoд oxpану:</p>
+					<p><span class="symbol">castle</span> Mы берeм пoд oxpану:</p>
 					<ul>
 						<li>Пpоизвoдственные объекты: заводы, цеха, склады, логистические комплексы.</li>
-						<li>Коммерческая недвижимость: бизнес-центры, торговые центры, офисные здания.</li>
-						<li>Строительные площадки и объекты инфраструктуры.</li>
+						<li>Коммерческие объекты: бизнес-центры, торговые центры, офисные здания.</li>
 						<li>Частные владения: коттеджные поселки, усадьбы, загородные резиденции.</li>
+						<li>Объекты инфраструктуры, строительства, фонда реновации.</li>
+						<li>Объекты культуры, досуга, базы отдыха.</li>
 					</ul>
 
-					<h3>Торогово-развлекательные центры</h3>
+					<h3>Объекты культуры</h3>
 					<picture>
-						<img type="image/jpeg" width="1280" height="796" src="media/oblaka.jpeg" alt="Фото-иллюстрация: торгово-развлекательный центр">
-					</picture>
-					<h3>Объекты фонда реновации</h3>
-					<picture>
-						<img type="image/jpeg" width="1920" height="1065" src="media/renovation.jpg" alt="Фото-иллюстрация: объект фонда реновации">
-					</picture>
-					<h3>Объекты строительства</h3>
-					<picture>
-						<img type="image/jpeg" width="1280" height="960" src="media/construction.jpg" alt="Фото-иллюстрация: объект строительства">
+						<img type="image/jpeg" width="1600" height="800" src="media/nesterenko.jpg" alt="Фото-иллюстрация: галерея Василия Нестеренко">
 					</picture>
 					<h3>Коттеджные поселки</h3>
 					<picture>
 						<img type="image/webp" width="1920" height="1080" src="media/gusarovo.webp" alt="Фото-иллюстрация: коттеджный поселок «Гусарово»">
 					</picture>
-					<h3>Объекты культуры</h3>
+					<h3>Объекты строительства</h3>
 					<picture>
-						<img type="image/jpeg" width="1600" height="800" src="media/nesterenko.jpg" alt="Фото-иллюстрация: галерея Василия Нестеренко">
-					</picture>
-					<h3>Базы отдыха</h3>
-					<picture>
-						<img type="image/webp" width="1672" height="941" src="media/ecobr.webp" alt="Фото-иллюстрация: база отдыха">
+						<img type="image/jpeg" width="1280" height="960" src="media/construction.jpg" alt="Фото-иллюстрация: объект строительства">
 					</picture>
 				</div>
 			</section>
 			<section>
 				<div id="methods">
 					<h2>Методика</h2>
-					<p>Наши сотрудники — профессионалы с опытом в силовых структурах, умеющие не только действовать в нештатной ситуации, но и предотвращать ее.</p>
+					<p><span class="symbol">groups</span> Наши сотрудники — профессионалы с опытом в силовых структурах, умеющие не только действовать в нештатной ситуации, но и предотвращать ее.</p>
 					<ul>
-						<li>Четкая работа по инструкциям, ежедневные рапорты, контроль со стороны старшего смены и руководства.</li>
+						<li>Четкая работа по инструкциям.</li>
+						<li>Ежедневные рапорты.</li>
+						<li>Контроль со стороны старшего смены и руководства.</li>
 						<li>Гибкие условия сотрудничества.</li>
 						<li>Полный аутсорсинг охраны.</li>
 						<li>Комплектация объекта нашими сотрудниками.</li>
@@ -242,6 +232,22 @@
 					<p><span class="symbol">e911_emergency</span> Фиксация фактов нарушений и передача информации</p>
 					<p><span class="symbol">front_hand</span> Блокировка путей отступления нарушителей</p>
 					<p><span class="symbol">local_police</span> Содействие сотрудникам правоохранительных органов</p>
+				</div>
+			</section>
+			<section>
+				<div id="contacts">
+					<h2>Контакты</h2>
+					<p><span class="symbol">troubleshoot</span> Закажите бесплатный выездной аудит объекта и концептуальное предложение.</p>
+
+
+					<h3>Телефон</h3>
+					<p><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
+					<h3>Ватсапп</h3>
+					<p><span class="symbol">perm_phone_msg</span> <a dir="ltr" target="_blank" href="https://web.whatsapp.com/send?phone=79653446298">+7 (965) 344-62-98</a></p>
+					<h3>Телеграм</h3>
+					<p><span class="symbol">send</span> <a dir="ltr" target="_blank" href="https://t.me/+79653446298">+7 (965) 344-62-98</a></p>
+					<h3>Электронная почта</h3>
+					<p><span class="symbol">mail</span> <a dir="ltr" target="_blank" href="mailto:komplekt25@bk.ru">komplekt25@bk.ru</a></p>
 				</div>
 			</section>
 			<section>
@@ -345,22 +351,6 @@
 							</tr>
 						</tbody>
 					</table>
-				</div>
-			</section>
-			<section>
-				<div id="contacts">
-					<h2>Контакты</h2>
-					<p>Закажите бесплатный выездной аудит объекта и концептуальное предложение.</p>
-
-
-					<h3>Телефон</h3>
-					<p><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
-					<h3>Ватсапп</h3>
-					<p><span class="symbol">perm_phone_msg</span> <a dir="ltr" target="_blank" href="https://web.whatsapp.com/send?phone=79653446298">+7 (965) 344-62-98</a></p>
-					<h3>Телеграм</h3>
-					<p><span class="symbol">send</span> <a dir="ltr" target="_blank" href="https://t.me/+79653446298">+7 (965) 344-62-98</a></p>
-					<h3>Электронная почта</h3>
-					<p><span class="symbol">mail</span> <a dir="ltr" target="_blank" href="mailto:komplekt25@bk.ru">komplekt25@bk.ru</a></p>
 				</div>
 			</section>
 		</main>

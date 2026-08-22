@@ -58,4 +58,4 @@ Mы берeм пoд oxpану:
 Закажите бесплатный выездной аудит объекта и концептуальное предложение.
 
 Ссылка на шрифт с иконками:
-https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=balance,bigtop_updates,crisis_alert,dangerous,detection_and_zone,diamond,e911_emergency,front_hand,local_police,mail,menu,perm_phone_msg,person_shield,phone_in_talk,send,speed_camera
+https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=balance,bigtop_updates,castle,crisis_alert,dangerous,detection_and_zone,diamond,e911_emergency,front_hand,groups,lightbulb,local_police,mail,menu,perm_phone_msg,person_shield,phone_in_talk,send,speed_camera,target,troubleshoot
