@@ -1,8 +1,8 @@
 pages:
   stage: deploy
   script:
-    - echo 'Nothing to do...'
-  artifacts:
+    - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec gzip -f -k {} \;
+    - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec brotli -f -k {} \;  artifacts:
     paths:
       - public
   only:

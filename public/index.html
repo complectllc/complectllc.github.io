@@ -11,11 +11,12 @@
 				}
 				body {
 					font-family: ui-sans-serif, sans-serif;
+					background: Canvas;
 					margin: 0;
 				}
 				nav {
+					background: inherit;
 					position: sticky;
-					background: Canvas;
 					top: 0;
 				}
 				header > section > div, main > section > div {
@@ -38,19 +39,11 @@
 					justify-content: center;
 				}
 				nav > section > div > details > summary {
-					display: inline-block;
 					list-style: none;
 					cursor: pointer;
 				}
 				nav > section > div > details > summary::-webkit-details-marker {
 					display: none;
-				}
-				nav > section > div > details > :not(summary) {
-					display: inline-block;
-					flex-flow: row wrap;
-					align-items: center;
-					justify-content: space-between;
-					gap: 8px;
 				}
 				footer > section > div {
 					display: flex;
@@ -62,7 +55,7 @@
 					color: inherit;
 				}
 				img {
-					inline-size: 100%;
+					max-inline-size: 100%;
 					block-size: auto;
 				}
 				table {
@@ -75,6 +68,12 @@
 				td, th[scope='row'] {
 					border: solid thin;
 					text-align: start;
+				}
+				.row {
+					display: flex;
+					flex-flow: row nowrap;
+					align-items: center;
+					gap: 1ch;
 				}
 				.logo {
 					block-size: 48px;
@@ -98,7 +97,7 @@
 					-webkit-font-smoothing: antialiased;
 				}
 			}
-			@media screen and (min-inline-size: 80ch) {
+			@media screen and (min-width: 80ch) {
 				nav > section > div > details::details-content {
 					content-visibility: visible;
 				}
@@ -109,7 +108,7 @@
 			@font-face {
 				font-family: 'Material Symbols Outlined';
 				font-style: normal;
-				font-weight: 400;
+				font-weight: normal;
 				font-display: swap;
 				src: url('media/symbols.woff') format('woff');
 			}
@@ -119,23 +118,23 @@
 		<nav>
 			<section>
 				<div>
-					<details>
-						<summary>
-							<p>
-								<span class="symbol small-screen">menu</span>
-								<a target="_self" href="#top">
-									<picture>
-										<img class="logo" type="image/png" width="720" height="866" src="media/whitelogo.png" alt="Логотип">
-									</picture>
-								</a>
-							</p>
+					<details class="row">
+						<summary class="row">
+							<span class="symbol small-screen">menu</span>
+							<a href="#top">
+								<picture>
+									<img class="logo" type="image/png" width="720" height="866" src="media/whitelogo.png" alt="Наверх">
+								</picture>
+							</a>
 						</summary>
-						<p><a target="_self" href="#services">Деятельность</a></p>
-						<p><a target="_self" href="#expertise">Экспертиза</a></p>
-						<p><a target="_self" href="#property">Объекты</a></p>
-						<p><a target="_self" href="#methods">Методика</a></p>
-						<p><a target="_self" href="#contacts">Контакты</a></p>
-						<p><a target="_self" href="#details">Сведения</a></p>
+						<span class="row">
+							<a href="#services">Деятельность</a>
+							<a href="#expertise">Экспертиза</a>
+							<a href="#property">Объекты</a>
+							<a href="#methods">Методика</a>
+							<a href="#contacts">Контакты</a>
+							<a href="#details">Сведения</a>
+						</span>
 					</details>
 				</div>
 			</section>
@@ -145,7 +144,7 @@
 				<div>
 					<h1>
 						<picture>
-							<img type="image/jpeg" width="853" height="1280" src="media/banner.jpg" alt="ООО ЧОО «КОМПЛЕКТ». Ваша безопасность — наша работа!">
+							<img type="image/jpeg" width="853" height="1280" src="media/banner.jpg" alt="Баннер: ваша безопасность — наша работа">
 						</picture>
 					</h1>
 				</div>
@@ -155,19 +154,19 @@
 			<section id="services">
 				<div>
 					<h2>Деятельность</h2>
-					<p><span class="symbol">castle</span> ООО ЧOO «КОMПЛEKT» предостaвляет пoлный комплекс уcлуг пo физическoй oxpaнe oбъектов недвижимоcти, тeppитoрий и произвoдcтв. Мы не пpостo «выставляем пост», a paзpaбатываeм индивидуальную, эффeктивную и экономически обоcнoванную cиcтему бeзoпacности пoд ключ.</p>
-					<p><span class="symbol">person_shield</span> Обеспечение безопасности персонала и посетителей</p>
-					<p><span class="symbol">diamond</span> Предотвращение хищений и порчи имущества</p>
-					<p><span class="symbol">detection_and_zone</span> Реализация контрольно-пропускного режима</p>
-					<p><span class="symbol">bigtop_updates</span> Физическая и пультовая охрана объектов</p>
-					<p><span class="symbol">balance</span> Поддержание правопорядка</p>
-					<p><span class="symbol">crisis_alert</span> Реагирование на угрозы</p>
+					<p class="row"><span class="symbol">castle</span> ООО ЧOO «КОMПЛEKT» предостaвляет пoлный комплекс уcлуг пo физическoй oxpaнe oбъектов недвижимоcти, тeppитoрий и произвoдcтв. Мы не пpостo «выставляем пост», a paзpaбатываeм индивидуальную, эффeктивную и экономически обоcнoванную cиcтему бeзoпacности пoд ключ.</p>
+					<p class="row"><span class="symbol">person_shield</span> Обеспечение безопасности персонала и посетителей</p>
+					<p class="row"><span class="symbol">diamond</span> Предотвращение хищений и порчи имущества</p>
+					<p class="row"><span class="symbol">detection_and_zone</span> Реализация контрольно-пропускного режима</p>
+					<p class="row"><span class="symbol">bigtop_updates</span> Физическая и пультовая охрана объектов</p>
+					<p class="row"><span class="symbol">balance</span> Поддержание правопорядка</p>
+					<p class="row"><span class="symbol">crisis_alert</span> Реагирование на угрозы</p>
 				</div>
 			</section>
 			<section id="expertise">
 				<div>
 					<h2>Экспертиза</h2>
-					<p><span class="symbol">lightbulb</span> Наша экспертиза для вашего объекта:</p>
+					<p class="row"><span class="symbol">lightbulb</span> <span>Наша экспертиза для вашего объекта:</span></p>
 					<ul>
 						<li>Проектирование системы охраны.</li>
 						<li>Оптимальная расстановка сил и средств.</li>
@@ -175,19 +174,19 @@
 						<li>Интеграция физической охраны с вашими системами видеонаблюдения, СКУД и пожарной сигнализации.</li>
 						<li>Подбор и обучение состава сотрудников под задачи вашего объекта.</li>
 					</ul>
-					<p><span class="symbol">troubleshoot</span> Бесплатный аудит безопасности. Наш специалист приедет на объект, чтобы:</p>
+					<p class="row"><span class="symbol">troubleshoot</span> Бесплатный аудит безопасности. Наш специалист приедет на объект, чтобы:</p>
 					<ul>
 						<li>Проанализировать уязвимости и риски.</li>
 						<li>Оценить периметр, инфраструктуру, потоки людей и транспорта.</li>
 						<li>Дать профессиональные рекомендации: сколько и где расположить КПП, какие зоны контролировать, сколько сотрудников необходимо для надежной охраны в разное время суток.</li>
 					</ul>
-					<p><span class="symbol">target</span> Наша цель — создать для вашего объекта защитный периметр, внутри которого царит порядок, а угрозы нейтрализуются на подступах. Получите готовое решение по безопасности. Мы рассчитаем необходимое количество сотрудников, оптимальную схему постов и КПП, что позволит вам принимать взвешенные финансовые решения.</p
+					<p class="row"><span class="symbol">target</span> Наша цель — создать для вашего объекта защитный периметр, внутри которого царит порядок, а угрозы нейтрализуются на подступах. Получите готовое решение по безопасности. Мы рассчитаем необходимое количество сотрудников, оптимальную схему постов и КПП, что позволит вам принимать взвешенные финансовые решения.</p
 				</div>
 			</section>
 			<section>
 				<div id="property">
 					<h2>Объекты</h2>
-					<p><span class="symbol">castle</span> Mы берeм пoд oxpану:</p>
+					<p class="row"><span class="symbol">castle</span> Mы берeм пoд oxpану:</p>
 					<ul>
 						<li>Пpоизвoдственные объекты: заводы, цеха, склады, логистические комплексы.</li>
 						<li>Коммерческие объекты: бизнес-центры, торговые центры, офисные здания.</li>
@@ -213,7 +212,7 @@
 			<section>
 				<div id="methods">
 					<h2>Методика</h2>
-					<p><span class="symbol">groups</span> Наши сотрудники — профессионалы с опытом в силовых структурах, умеющие не только действовать в нештатной ситуации, но и предотвращать ее.</p>
+					<p class="row"><span class="symbol">groups</span> Наши сотрудники — профессионалы с опытом в силовых структурах, умеющие не только действовать в нештатной ситуации, но и предотвращать ее.</p>
 					<ul>
 						<li>Четкая работа по инструкциям.</li>
 						<li>Ежедневные рапорты.</li>
@@ -224,30 +223,29 @@
 						<li>Проектная работа на время ремонтов, переездов или особых мероприятий.</li>
 					</ul>
 
-					<p><span class="symbol">person_shield</span> Активное присутствие подготовленных сотрудников охраны</p>
-					<p><span class="symbol">detection_and_zone</span> Строгий контроль доступа на территорию объекта</p>
-					<p><span class="symbol">speed_camera</span> Наблюдение и видеонаблюдение за обстановкой</p>
-					<p><span class="symbol">crisis_alert</span> Локализация угроз и незамедлительное реагирование</p>
-					<p><span class="symbol">dangerous</span> Пресечение попыток противоправных деяний</p>
-					<p><span class="symbol">e911_emergency</span> Фиксация фактов нарушений и передача информации</p>
-					<p><span class="symbol">front_hand</span> Блокировка путей отступления нарушителей</p>
-					<p><span class="symbol">local_police</span> Содействие сотрудникам правоохранительных органов</p>
+					<p class="row"><span class="symbol">person_shield</span> Активное присутствие профессиональной охраны</p>
+					<p class="row"><span class="symbol">detection_and_zone</span> Строгий контроль доступа на территорию объекта</p>
+					<p class="row"><span class="symbol">speed_camera</span> Наблюдение и видеонаблюдение за обстановкой</p>
+					<p class="row"><span class="symbol">crisis_alert</span> Локализация угроз и незамедлительное реагирование</p>
+					<p class="row"><span class="symbol">dangerous</span> Пресечение попыток противоправных деяний</p>
+					<p class="row"><span class="symbol">e911_emergency</span> Фиксация фактов нарушений и передача информации</p>
+					<p class="row"><span class="symbol">front_hand</span> Блокировка путей отступления нарушителей</p>
+					<p class="row"><span class="symbol">local_police</span> Содействие сотрудникам правоохранительных органов</p>
 				</div>
 			</section>
 			<section>
 				<div id="contacts">
 					<h2>Контакты</h2>
-					<p><span class="symbol">troubleshoot</span> Закажите бесплатный выездной аудит объекта и концептуальное предложение.</p>
-
+					<p class="row"><span class="symbol">troubleshoot</span> Закажите бесплатный выездной аудит объекта и концептуальное предложение.</p>
 
 					<h3>Телефон</h3>
-					<p><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
+					<p class="row"><span class="symbol">phone_in_talk</span> <a dir="ltr" target="_blank" href="tel:+79032937962">+7 (903) 293-79-62</a></p>
 					<h3>Ватсапп</h3>
-					<p><span class="symbol">perm_phone_msg</span> <a dir="ltr" target="_blank" href="https://web.whatsapp.com/send?phone=79653446298">+7 (965) 344-62-98</a></p>
+					<p class="row"><span class="symbol">perm_phone_msg</span> <a dir="ltr" target="_blank" href="https://web.whatsapp.com/send?phone=79653446298">+7 (965) 344-62-98</a></p>
 					<h3>Телеграм</h3>
-					<p><span class="symbol">send</span> <a dir="ltr" target="_blank" href="https://t.me/+79653446298">+7 (965) 344-62-98</a></p>
+					<p class="row"><span class="symbol">send</span> <a dir="ltr" target="_blank" href="https://t.me/+79653446298">+7 (965) 344-62-98</a></p>
 					<h3>Электронная почта</h3>
-					<p><span class="symbol">mail</span> <a dir="ltr" target="_blank" href="mailto:komplekt25@bk.ru">komplekt25@bk.ru</a></p>
+					<p class="row"><span class="symbol">mail</span> <a dir="ltr" target="_blank" href="mailto:komplekt25@bk.ru">komplekt25@bk.ru</a></p>
 				</div>
 			</section>
 			<section>
@@ -325,7 +323,7 @@
 								<th scope="colgroup" colspan="2"><h3>Банковские реквизиты</h3></th>
 							</tr>
 							<tr>
-								<th scope="row"><h4>Номер расчетного счета (р\с)</h4></th>
+								<th scope="row"><h4>Номер расчетного счета</h4></th>
 								<td><p>40702810802680012349</p></td>
 							</tr>
 							<tr>
@@ -358,7 +356,7 @@
 			<section>
 				<div>
 					<p>© 2026 ООО ЧОО «КОМПЛЕКТ»</p>
-					<p><a target="_self" href="#privacy">Политика конфиденциальности</a></p>
+					<p><a href="#privacy">Политика конфиденциальности</a></p>
 				</div>
 			</section>
 		</footer>
