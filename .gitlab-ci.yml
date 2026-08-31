@@ -1,12 +1,15 @@
 pages:
   stage: deploy
-  image: ruby:4.0-alpine
+  environment: production
+  image: alpine:3.24
+  before_script:
+    - apk add --no-cache brotli minify
   script:
-    - apk add --no-cache brotli
+    - minify --recursive --overwrite public/
     - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec gzip -f -k {} \;
     - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec brotli -f -k {} \;
   artifacts:
     paths:
       - public
-  only:
-    - main
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
