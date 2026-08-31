@@ -5,7 +5,7 @@ pages:
   before_script:
     - apk add --no-cache brotli minify
   script:
-    - minify --recursive --overwrite public/
+    - minify -ri public/
     - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec gzip -f -k {} \;
     - find public -type f -regex '.*\.\(htm\|html\|xml\|txt\|text\|js\|css\|svg\)$' -exec brotli -f -k {} \;
   artifacts:
