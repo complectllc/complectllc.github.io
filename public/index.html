@@ -13,11 +13,12 @@
 				body {
 					font-family: ui-sans-serif, sans-serif;
 					background-color: rgb(252 248 248);
+					background-image: url('media/xv.png');
 					color: rgb(28 27 28);
 					margin: 0;
 				}
 				nav {
-					background-color: inherit;
+					background: inherit;
 					position: sticky;
 					top: 0;
 				}
@@ -89,6 +90,12 @@
 					align-items: center;
 					gap: 1ch;
 				}
+				.row-wrap {
+					display: flex;
+					flex-flow: row wrap;
+					align-items: center;
+					gap: 1ch;
+				}
 				.logo {
 					inline-size: 48px;
 					vertical-align: middle;
@@ -140,8 +147,8 @@
 		<nav>
 			<div>
 				<details class="row">
-					<summary class="row"><span class="symbol narrow-only">menu</span> <a href="#top"><picture><img class="logo" width="720" height="866" src="media/darklogo.jpg" alt="Наверх"></picture></a></summary>
-					<span class="row"><a href="#services">Деятельность</a><a href="#expertise">Экспертиза</a><a href="#property">Объекты</a><a href="#methods">Методика</a><a href="#contacts">Контакты</a><a href="#details">Сведения</a></span>
+					<summary class="row"><span class="symbol narrow-only">menu</span> <a href="#top"><picture><img class="logo" width="720" height="866" src="media/darklogo.png" alt="Наверх"></picture></a></summary>
+					<span class="row-wrap"><a href="#services">Деятельность</a><a href="#expertise">Экспертиза</a><a href="#property">Объекты</a><a href="#methods">Методика</a><a href="#contacts">Контакты</a><a href="#details">Сведения</a></span>
 				</details>
 			</div>
 		</nav>
